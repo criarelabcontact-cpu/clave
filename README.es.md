@@ -1,8 +1,17 @@
-# Clave
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="marca/logo/clave-assinatura-vertical.svg">
+    <img src="marca/logo/clave-assinatura-vertical-claro.svg" alt="Clave" width="220">
+  </picture>
+</p>
+
+<p align="center"><b>El tono justo, en el tiempo justo.</b></p>
+
+<p align="center">Una alternativa gratuita y de código abierto a Mixed In Key para DJs, en el Mac.</p>
 
 [English](README.md) · [Português](README.pt-BR.md) · **Español**
 
-Una app de Mac para DJs: analiza tu colección de música (tono, BPM, energía y cues), te ayuda a armar sets y mashups en dos decks y separa cada pista en voz, melodía, bajo y batería.
+Clave es una app de Mac para DJs, gratuita y de código abierto, de la misma familia que Mixed In Key. Analiza tu colección de música (tono, BPM, energía y cues), te ayuda a armar sets y mashups en dos decks y separa cada pista en voz, melodía, bajo y batería. Es un proyecto independiente, con código propio, sin relación con Mixed In Key.
 
 ![La colección, con la rueda de tonos](docs/imagens/colecao.jpg)
 
