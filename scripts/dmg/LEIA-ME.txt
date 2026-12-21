@@ -1,0 +1,45 @@
+Clave 0.10.0
+
+Analisa a sua coleção de músicas (tom, BPM, energia e cues), ajuda a montar
+sets e mashups em dois decks e separa cada faixa em voz, melodia, baixo e
+bateria. O app está em português, inglês e espanhol: escolha o idioma em
+Ajustes.
+
+
+COMO INSTALAR
+
+1. Arraste o Clave para a pasta Aplicativos.
+2. Abra o Clave. Na primeira vez o macOS avisa que não conseguiu conferir o
+   app, porque ele não é assinado na Apple.
+3. Abra Ajustes do Sistema > Privacidade e Segurança, role até o aviso sobre
+   o Clave e clique em "Abrir Mesmo Assim". Só é preciso uma vez.
+
+Quem preferir o Terminal pode liberar o app com este comando:
+
+   xattr -dr com.apple.quarantine /Applications/Clave.app
+
+
+O QUE PRECISA
+
+- Mac com processador Apple (M1 ou mais novo).
+- macOS 14 ou mais novo. O app foi feito e testado no macOS 27; nas versões
+  anteriores ele não foi testado.
+- Para os stems: cerca de 3 GB de memória livres enquanto uma faixa é separada.
+
+
+O QUE O APP FAZ COM OS SEUS ARQUIVOS
+
+- Só lê as músicas. Ele só grava num arquivo quando você usa "Gravar", e
+  sempre numa cópia, conferida antes de trocar o original.
+- A coleção fica em ~/Library/Application Support/Clave.
+- Os stems ficam numa pasta temporária e somem quando o app fecha.
+
+
+LICENÇAS DE TERCEIROS
+
+- Separação de stems: modelo SCNet, de Weinan Tong e outros, licença MIT.
+  O texto da licença está dentro do app, em Contents/Resources/LICENSE-SCNet.
+- Leitura de arquivos OGG: stb_vorbis, de Sean Barrett, domínio público.
+
+O Clave não tem ligação com o Mixed In Key, o rekordbox, o Serato nem o
+Traktor. Esses nomes pertencem aos seus donos.

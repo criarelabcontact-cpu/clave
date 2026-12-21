@@ -1,0 +1,63 @@
+{
+  "identidade": {
+    "Noite": "#141016",
+    "Marfim": "#F3ECE0",
+    "Jacarandá": "#7B2D3F",
+    "Âmbar": "#FFB02E"
+  },
+  "modo_escuro": {
+    "Noite": "#141016",
+    "Carvão": "#1E1921",
+    "Grafite": "#2B2430",
+    "Linha": "#3D3443",
+    "Cinza-lilás": "#B3A9B8",
+    "Marfim": "#F3ECE0"
+  },
+  "modo_claro": {
+    "Névoa": "#F5F3F7",
+    "Branco": "#FFFFFF",
+    "Linha clara": "#E2DCE6",
+    "Cinza": "#6B6170",
+    "Tinta": "#1B161D",
+    "Âmbar escuro": "#9A5B00"
+  },
+  "decks": {
+    "Deck A": "#FFB02E",
+    "Deck B": "#6EA8FF"
+  },
+  "stems": {
+    "Voz": "#FF8FB1",
+    "Melodia": "#B79CFF",
+    "Baixo": "#3DD6A3",
+    "Bateria": "#FF7A4D"
+  },
+  "estado": {
+    "Erro": "#FF5D5D"
+  },
+  "roda_de_tons": {
+    "1A": "#F4877F",
+    "1B": "#FFC0BA",
+    "2A": "#EB9251",
+    "2B": "#FEC7A2",
+    "3A": "#D2A333",
+    "3B": "#EDD198",
+    "4A": "#A8B446",
+    "4B": "#D2DB9E",
+    "5A": "#70C174",
+    "5B": "#B4E3B4",
+    "6A": "#1DC6A6",
+    "6B": "#9BE6D1",
+    "7A": "#00C2D3",
+    "7B": "#93E4ED",
+    "8A": "#40B7F3",
+    "8B": "#A0DDFF",
+    "9A": "#81A8FF",
+    "9B": "#BBD4FF",
+    "10A": "#B198F7",
+    "10B": "#D7CAFF",
+    "11A": "#D58CDA",
+    "11B": "#F0C3F2",
+    "12A": "#EC85AF",
+    "12B": "#FFBFD7"
+  }
+}
